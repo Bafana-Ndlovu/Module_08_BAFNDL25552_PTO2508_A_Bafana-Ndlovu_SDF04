@@ -1,0 +1,159 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #659f8f;
+  color: #333;
+}
+
+/* Footer Styling */
+.footer {
+  background-color: #659f8f;
+  color: black;
+  padding: 50px 20px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  border-radius: 15px;
+}
+
+/* Newsletter Section */
+.newsletter {
+  flex: 1 1 150px;
+}
+
+.newsletter h3 {
+  text-align: left;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+.subscribe-form button {
+  background-color: #e6675a;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.subscribe-form button:hover {
+  background-color: #c8564a;
+}
+
+/* Footer Links Section */
+.footer-links {
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  flex: 1 1 50px;
+  gap: 50px;
+  padding-bottom: 10px;
+}
+
+.link-column h4 {
+  margin-bottom: 15px;
+}
+
+.link-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.link-column ul li {
+  margin-bottom: 8px;
+}
+
+.link-column a {
+  text-decoration: none;
+  color: rgb(44, 42, 42);
+  transition: color 0.3s ease;
+}
+
+.link {
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Footer Logo */
+.footer-logo {
+  text-align: left;
+  margin-left: 5px;
+  margin-top: 50px;
+  padding-top: 10px;
+  border-top: 1.5px solid red;
+}
+
+.footer-logo img {
+  width: 180px;
+  opacity: 0.9;
+}
+
+/* Responsive Layout */
+@media (max-width: 375px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    align-items: flex-start;
+  }
+}
+
+/* Responsive Layout  */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: flex-start;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+  }
+
+  .subscribe-form input,
+  .subscribe-form button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    text-align: left;
+    font-size: 18px; /*Adjust for smaller screens  */
+    padding: 10px 20px;
+    width: 100%;
+  }
+}
